@@ -1,0 +1,5 @@
+Welcome to LED Gin Rummy! The pocket card table of nineteen eighty is back.
+Collect your sets and runs, throw away the rest, and knock before the dealer
+does.
+
+Knock, or wait for gin?

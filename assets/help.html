@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Gin Rummy help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Gin Rummy help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Gin Rummy by ear</a></li>
+</ul>
+</nav>
+<p>The gin rummy of Entex's Jackpot of 1980, made again for blind and sighted players. You can play it entirely by ear. Sighted players get the pocket game with its blue-green cards. Both play the same game by the same rules.</p>
+<p>The extended games are full gin rummy, Oklahoma gin, straight gin and basic rummy.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-gin-rummy/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>This plays the gin rummy of Entex's Jackpot of 1980. Collect sets of three or four cards of one rank, and runs of three or more in one suit. The other cards are your unmatched cards. Pictures count 10 and an ace 1.</p>
+<p>Press D to deal, then S to show your cards. They are in the places 10 to 1, from left to right. The number key 0 is place 10. The upcard is at the right end, in place 0.</p>
+<p>If you want the upcard, press the number of a card you do not want, then C. The two change places, and your card is thrown away. If you do not want it, D draws a card from the stock into place 0 instead.</p>
+<p>C without a number throws away the card in place 0. Two numbers and C change two of your cards with each other, as often as you like. Delete clears what you have pressed.</p>
+<p>If your unmatched cards make 10 or less, you can knock. Press K. For each set or run, press its numbers and then M. The first 0 is place 10, the second is place 0. At last press the number of the card you throw away, and C. If all cards are matched, that is gin.</p>
+<p>If the dealer knocks, his cards are shown. Press S for yours, then meld with numbers and M, and press C. The machine lays your other cards on his sets by itself.</p>
+<p>The lower hand wins the difference. Gin brings 25 more, and so does beating the one who knocked. After 15 turns nobody wins. A game goes to 100 points. The winner gets 100 more, 200 if the other has nothing, and each hand won is worth 25.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">D</th><td>Deal, or draw from the stock</td></tr>
+<tr><th scope="row">S</th><td>Show your cards</td></tr>
+<tr><th scope="row">0 to 9</th><td>Choose a place</td></tr>
+<tr><th scope="row">C or Enter</th><td>Change, or discard</td></tr>
+<tr><th scope="row">K</th><td>Knock</td></tr>
+<tr><th scope="row">M</th><td>Meld the chosen cards</td></tr>
+<tr><th scope="row">Delete</th><td>Clear entry</td></tr>
+<tr><th scope="row">T</th><td>Total: hands and points</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr>
+<tr><th scope="row">U</th><td>The card in place 0</td></tr>
+<tr><th scope="row">V</th><td>What you have chosen</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-game">The original game</h3>
+<p>Options:</p>
+<ul><li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it plays.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Gin rummy:</strong> against the computer</li>
+<li><strong>Gin rummy, two players:</strong> for two people at one keyboard. Before each turn the cards are hidden, until that player presses Enter.</li>
+<li><strong>Oklahoma gin:</strong> the first open card tells how much deadwood you may knock with</li>
+<li><strong>Straight gin:</strong> no knocking, only gin</li>
+<li><strong>Basic rummy:</strong> put melds on the table and be out first, with one to three computer players</li></ul>
+<p>Options:</p>
+<ul><li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well they play.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it plays.</li>
+<li><strong>Points to win:</strong> 50; 100; 150; 250. At first 100. A game ends when somebody has them.</li>
+<li><strong>Order of your cards:</strong> by suit; by rank. At first by suit. How your hand is sorted.</li>
+<li><strong>Rummy opponents:</strong> 1; 2; 3. At first 1. For basic rummy.</li>
+<li><strong>Practice:</strong> Gin with advice; Find the melds.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<h3 id="gin-rummy">Gin rummy</h3>
+<p>Collect sets of three or four cards of one rank, and runs of three or more in one suit. The ace is low. The rest of your cards is deadwood: pictures count 10, an ace 1, and the others their number.</p>
+<p>Both get ten cards. The first open card is offered to the player who did not deal, then to the dealer. U takes it and P passes. After that, each turn starts with D, a card from the stock, or U, the open card.</p>
+<p>Then discard: go to a card with Left and Right Arrow and press Enter. You cannot throw away the open card that you just took.</p>
+<p>With 10 points of deadwood or less you can knock. Go to the card you want to discard and press K. The game finds the best melds for both by itself. The other player may lay cards off on your melds, but not if you have no deadwood, which is gin.</p>
+<p>The knocker wins the difference. Gin brings 25 more. If the other has the same or less, that is an undercut, and brings the other 25 more. When two cards are left in the stock, nobody wins.</p>
+<p>A game goes to 100 points. The winner then gets 100 more, or 200 if the other has nothing, and both get 25 for each hand they won.</p>
+<p>In Oklahoma gin the first open card tells how much deadwood you may knock with. If it is an ace, only gin counts. In straight gin only gin counts always.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>Go through your cards</td></tr>
+<tr><th scope="row">Up and Down Arrow</th><td>Go to another suit</td></tr>
+<tr><th scope="row">D</th><td>Draw from the stock</td></tr>
+<tr><th scope="row">U</th><td>Take the open card</td></tr>
+<tr><th scope="row">P</th><td>Pass on the first open card</td></tr>
+<tr><th scope="row">Enter or Space</th><td>Discard this card, or go on</td></tr>
+<tr><th scope="row">K</th><td>Knock with this card as the discard</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr>
+<tr><th scope="row">V</th><td>Your deadwood</td></tr>
+<tr><th scope="row">T</th><td>The open card, the stock, and what was taken</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">L</th><td>What you can do now</td></tr></tbody></table>
+<h3 id="basic-rummy">Basic rummy</h3>
+<p>Be the first to get rid of all your cards. Two players get ten cards, three or four players get seven.</p>
+<p>Each turn starts with D, a card from the stock, or U, the open card. Then you may put melds on the table: mark three or more cards with Space, and press M. They must be a set of one rank, or a run in one suit. The ace is low.</p>
+<p>O lays the card you are on off on any meld on the table, also one of another player, if it fits.</p>
+<p>Enter discards the card you are on and ends your turn. If you have no cards left, you win the hand, and get the points of all cards the others still hold. Pictures count 10, an ace 1.</p>
+<p>When the stock is empty, the discards are turned over. After the second time nobody wins the hand.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Left and Right Arrow</th><td>Go through your cards</td></tr>
+<tr><th scope="row">Up and Down Arrow</th><td>Go to another suit</td></tr>
+<tr><th scope="row">D</th><td>Draw from the stock</td></tr>
+<tr><th scope="row">U</th><td>Take the open card</td></tr>
+<tr><th scope="row">Space</th><td>Mark a card</td></tr>
+<tr><th scope="row">M</th><td>Meld the marked cards</td></tr>
+<tr><th scope="row">O</th><td>Lay this card off on a meld</td></tr>
+<tr><th scope="row">Enter</th><td>Discard this card, or go on</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr>
+<tr><th scope="row">T</th><td>The table</td></tr>
+<tr><th scope="row">S</th><td>Score</td></tr>
+<tr><th scope="row">L</th><td>What you can do now</td></tr></tbody></table>
+<h3 id="find-the-melds">Find the melds</h3>
+<p>You hear ten cards. Find the best sets and runs, add up the cards that are left, type the number and press Enter. Then you hear the best way. Some cards could be used in two ways, so look twice.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">0 to 9</th><td>Type the deadwood</td></tr>
+<tr><th scope="row">Enter</th><td>Answer</td></tr>
+<tr><th scope="row">Delete</th><td>Clear</td></tr>
+<tr><th scope="row">C</th><td>The cards again</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Gin with advice:</strong> gin rummy, but V also tells the best melds and discard</li>
+<li><strong>Find the melds:</strong> eight hands: how much deadwood is left?</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Gin Rummy</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game.</p>
+<h2 id="by-ear">Playing LED Gin Rummy by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play and press D, then S. You hear your ten cards with their places, from 10 to 1, and the upcard.</li>
+<li>If the upcard helps you, press the number of a card you do not want and then C. If not, press D for a card from the stock, then a number and C. C alone throws the new card away.</li>
+<li>The dealer plays. You hear what he takes and throws away. Press S for your next turn. H reads your cards again.</li>
+<li>Two numbers and C change two cards. That way you can keep sets side by side.</li>
+<li>When your unmatched cards make 10 or less, press K and meld as the help says.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">Shuffle and deal</th><td>A quick row of flicks</td></tr>
+<tr><th scope="row">You draw</th><td>One soft flick</td></tr>
+<tr><th scope="row">The other player plays</th><td>Two low beeps</td></tr>
+<tr><th scope="row">A card is thrown away</th><td>A short tap</td></tr>
+<tr><th scope="row">A place is chosen</th><td>A beep, higher for higher places</td></tr>
+<tr><th scope="row">Two cards change</th><td>Three quick beeps, up and down</td></tr>
+<tr><th scope="row">A meld</th><td>Three rising beeps</td></tr>
+<tr><th scope="row">A knock</th><td>Three knocks</td></tr>
+<tr><th scope="row">Gin</th><td>Four rising bells</td></tr>
+<tr><th scope="row">You win</th><td>Six rising notes</td></tr>
+<tr><th scope="row">You lose</th><td>Four falling notes</td></tr>
+<tr><th scope="row">Nobody wins</th><td>Three equal notes</td></tr>
+<tr><th scope="row">This cannot be done</th><td>Two soft notes, the last one lower</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Nothing depends on a side, so mono and stereo tell you the same.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-gin-rummy/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>
