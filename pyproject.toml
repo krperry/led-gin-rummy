@@ -1,6 +1,6 @@
 [project]
 name = "led-gin-rummy"
-version = "1.1.0"
+version = "1.2.0"
 description = "Gin rummy like Entex's Jackpot of 1980, full gin and basic rummy, for blind and sighted players"
 license = "MIT"
 requires-python = ">=3.10"
